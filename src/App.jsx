@@ -1,14 +1,14 @@
-import './App.css'
-import { Routes, Route, link } from 'react-router'
+import "./App.css";
+import { Routes, Route } from "react-router";
+import NotFound from "./pages/NotFound"; 
+import Edit from "./pages/Edit";
 
-
-
-function App() {
-
-
-  return ()
-
+export default function App() {
+  return (
+    <Routes>
+      <Route path="/apartments/:itemID/edit" element={<Edit />} />
+      <Route path="*" element={<NotFound />} />
+    </Routes>
+  );
 }
-
-
-export default App;
+ 
