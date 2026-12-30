@@ -8,13 +8,15 @@ import Navbar from "./Components/Navbar";
 
 export default function App() {
   return (
-    <Navbar>
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/apartments/:itemID/edit" element={<Edit />} />
-        <Route path="*" element={<NotFound />} />
-      </Routes>
-    </Navbar>
+    <div>
+      <Navbar>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/apartments/:itemID/edit" element={<Edit />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </Navbar>
+    </div>
   );
 }

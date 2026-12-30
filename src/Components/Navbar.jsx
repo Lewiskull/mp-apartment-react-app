@@ -1,5 +1,6 @@
 import { NavLink } from "react-router";
 import logo from "../assets/logo.png";
+import Footer from "./Footer";
 
 export default function Navbar({ children }) {
   return (
@@ -15,7 +16,7 @@ export default function Navbar({ children }) {
 
       {/* Sidebar + Routes */}
       <div className="flex flex-1">
-        <nav className="bg-[#E8DDCB] flex flex-col gap-6 p-6 w-56 border-r border-gray-400">
+        <nav className="bg-[#F0E9DD] flex flex-col gap-6 p-6 w-56 border-r border-gray-400">
           <NavLink
             to="/"
             className={({ isActive }) =>
@@ -43,6 +44,7 @@ export default function Navbar({ children }) {
         </nav>
         <div className="flex-1 min-w-0">{children}</div>
       </div>
+      <Footer />
     </div>
   );
 }
