@@ -10,7 +10,7 @@ export default function Navbar({ children }) {
         <img src={logo} alt="logo" className="w-20 h-20" />
 
         <h1 className="flex-1 text-3xl text-center">
-          Welcome to Our Apartment Rental Website
+          Apartment Rental Website
         </h1>
       </div>
 
@@ -43,7 +43,9 @@ export default function Navbar({ children }) {
           </NavLink>
         </nav>
         <div className="flex-1 min-w-0">{children}</div>
-      </div>
+      </div> 
+
+       {/* Footer */}
       <Footer />
     </div>
   );
