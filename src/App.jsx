@@ -1,5 +1,5 @@
 import "./App.css";
-import { Routes, Route, Link } from "react-router";
+import { Routes, Route } from "react-router";
 import SideBar from "./components/SideBar";
 import AboutPage from "./pages/AboutPage";
 
